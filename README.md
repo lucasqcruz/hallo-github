@@ -1,10 +1,10 @@
 # hallo-github
 
-A repositry for testing and learning GitHub workflows.
+A repository for testing and learning GitHub workflows.
 
 ## About
 
-This is a pratice repository used to explore Git and GitHub features,
+This is a practice repository used to explore Git and GitHub features,
 including branching, commits, and pull requests.
 
 ## Getting Started
